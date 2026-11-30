@@ -1,6 +1,6 @@
 # crypto-finder Builder based on:
 # https://github.com/scanoss/crypto-finder/blob/main/Dockerfile
-FROM  registry.access.redhat.com/ubi9/go-toolset:1.27.3-1795320499@sha256:ecfbfea4a8c479a9ae9655ef6bdb692fcdd2d1bdfcea86ad7b168de147a852a2 AS builder
+FROM  registry.access.redhat.com/ubi9/go-toolset:1.27.4-1796020329@sha256:d6061ccb1a30c848b46e95ca7e4a36d6713efdfe539b7bcc09e1501b25777433 AS builder
 USER root
 
 # Set working directory
