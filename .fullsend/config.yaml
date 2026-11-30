@@ -22,7 +22,10 @@ tracker:
                 # Scaffold defaults (DefaultIssueCreationRepos): required so
                 # retro proposals and triage prerequisites that localize to
                 # the platform and agent layers can be filed upstream.
-                # Dropped by hand in 7ac140a6 — keep them.
+                # fullsend-ai/fullsend was dropped by the hand migration in
+                # 7ac140a6; fullsend-ai/agents was absent before that commit
+                # and is restored here to match the scaffold default.
+                # Keep both.
                 - fullsend-ai/fullsend
                 - fullsend-ai/agents
 inference:
